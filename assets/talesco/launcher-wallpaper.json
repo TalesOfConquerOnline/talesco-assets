@@ -8,40 +8,40 @@
       "name": "RohaneJaze",
       "className": "Warrior",
       "color": "#ffb74d",
-      "x": 1004,
-      "y": 744
+      "x": 1000,
+      "y": 636
     },
     {
       "index": 2,
       "name": "JustStart",
       "className": "Archer",
       "color": "#aed581",
-      "x": 1478,
-      "y": 814
+      "x": 1485,
+      "y": 722
     },
     {
       "index": 3,
       "name": "Veee",
       "className": "Water Taoist",
       "color": "#4fc3f7",
-      "x": 779,
-      "y": 1164
+      "x": 778,
+      "y": 1094
     },
     {
       "index": 4,
       "name": "GukMon",
       "className": "Trojan",
       "color": "#f06292",
-      "x": 1669,
-      "y": 1271
+      "x": 1671,
+      "y": 1180
     },
     {
       "index": 5,
       "name": "Vibz",
       "className": "Fire Taoist",
       "color": "#ff8a65",
-      "x": 1200,
-      "y": 1605
+      "x": 1207,
+      "y": 1469
     }
   ]
 }
