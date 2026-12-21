@@ -5,43 +5,43 @@
   "heroes": [
     {
       "index": 1,
-      "name": "RohaneJaze",
-      "className": "Warrior",
-      "color": "#ffb74d",
-      "x": 1000,
-      "y": 636
-    },
-    {
-      "index": 2,
-      "name": "JustStart",
-      "className": "Archer",
-      "color": "#aed581",
-      "x": 1485,
-      "y": 722
-    },
-    {
-      "index": 3,
-      "name": "Veee",
-      "className": "Water Taoist",
-      "color": "#4fc3f7",
-      "x": 778,
-      "y": 1094
-    },
-    {
-      "index": 4,
-      "name": "GukMon",
-      "className": "Trojan",
-      "color": "#f06292",
-      "x": 1671,
-      "y": 1180
-    },
-    {
-      "index": 5,
       "name": "Vibz",
       "className": "Fire Taoist",
       "color": "#ff8a65",
-      "x": 1207,
-      "y": 1469
+      "x": 1029,
+      "y": 617
+    },
+    {
+      "index": 2,
+      "name": "Veee",
+      "className": "Water Taoist",
+      "color": "#4fc3f7",
+      "x": 1440,
+      "y": 632
+    },
+    {
+      "index": 3,
+      "name": "Cooldown",
+      "className": "Warrior",
+      "color": "#ffb74d",
+      "x": 787,
+      "y": 1124
+    },
+    {
+      "index": 4,
+      "name": "Uzii",
+      "className": "Trojan",
+      "color": "#f06292",
+      "x": 1695,
+      "y": 1342
+    },
+    {
+      "index": 5,
+      "name": "Cinder",
+      "className": "Archer",
+      "color": "#aed581",
+      "x": 1329,
+      "y": 1441
     }
   ]
 }
