@@ -5,18 +5,18 @@
   "heroes": [
     {
       "index": 1,
-      "name": "Vibz",
+      "name": "Tornado",
       "className": "Fire Taoist",
       "color": "#ff8a65",
-      "x": 1029,
-      "y": 617
+      "x": 1005,
+      "y": 608
     },
     {
       "index": 2,
       "name": "Veee",
       "className": "Water Taoist",
       "color": "#4fc3f7",
-      "x": 1440,
+      "x": 1439,
       "y": 632
     },
     {
@@ -24,24 +24,24 @@
       "name": "Cooldown",
       "className": "Warrior",
       "color": "#ffb74d",
-      "x": 787,
-      "y": 1124
+      "x": 773,
+      "y": 1230
     },
     {
       "index": 4,
-      "name": "Uzii",
+      "name": "BossJV",
       "className": "Trojan",
       "color": "#f06292",
-      "x": 1695,
-      "y": 1342
+      "x": 1763,
+      "y": 997
     },
     {
       "index": 5,
-      "name": "Cinder",
+      "name": "VOID",
       "className": "Archer",
       "color": "#aed581",
-      "x": 1329,
-      "y": 1441
+      "x": 1347,
+      "y": 1310
     }
   ]
 }
